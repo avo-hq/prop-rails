@@ -65,3 +65,5 @@ end
 # gemspec path: '../confsmith'
 
 gem "confsmith"
+
+gem "cssbundling-rails", "~> 1.4"

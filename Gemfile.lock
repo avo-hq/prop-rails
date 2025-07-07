@@ -101,6 +101,8 @@ GEM
       rails (>= 8.0.2)
     connection_pool (2.5.3)
     crass (1.0.6)
+    cssbundling-rails (1.4.3)
+      railties (>= 6.0.0)
     date (3.4.1)
     debug (1.11.0)
       irb (~> 1.10)
@@ -375,6 +377,7 @@ DEPENDENCIES
   brakeman
   capybara
   confsmith
+  cssbundling-rails (~> 1.4)
   debug
   jbuilder
   jsbundling-rails
